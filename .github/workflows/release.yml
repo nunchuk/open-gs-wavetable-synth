@@ -103,4 +103,4 @@ jobs:
           Each holds \`gswavetable-render\`, the library, its headers and CMake package. \`gm.dls\` is not
           included: copy it from \`C:\\Windows\\System32\\drivers\\gm.dls\`. [Full changelog]($url/blob/$GITHUB_REF_NAME/CHANGELOG.md)
           EOF
-          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --title "Open GS $version" --notes-file notes.md
+          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --title "OpenGS $version" --notes-file notes.md

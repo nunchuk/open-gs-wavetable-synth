@@ -7,7 +7,10 @@ All notable changes to this project are documented here, following the
 
 ### Changed
 
-- README.md's header shows an "About Open GS" dialog in the Windows 98 style with the evidence
+- The project is called OpenGS, one word, in README.md, the header image, the change log, the
+  release workflow's titles and v0.1.0's release title (it was "Open GS"). Why: the release files
+  are `opengs-<platform>` already, and one word is the name people search for and cite.
+- README.md's header shows an "About OpenGS" dialog in the Windows 98 style with the evidence
   (52 recordings, 64 036 275 frames, 0 differing samples), the same image as the repository's
   social preview; the Windows about box of the synth moved below the introduction. Why: the header
   should show this project, and a 1280 x 640 image does both jobs.
@@ -19,7 +22,7 @@ All notable changes to this project are documented here, following the
 
 ## [0.1.0] - 2026-11-13
 
-The first release of Open GS: the Microsoft GS Wavetable Synth (MSGS) of Windows, reimplemented in
+The first release of OpenGS: the Microsoft GS Wavetable Synth (MSGS) of Windows, reimplemented in
 C++20 and bit-exact. 52 recordings of the Windows synth (64.0 M frames) replay with 0 differing
 samples, and Linux, macOS, Windows and WebAssembly render the same samples.
 
@@ -90,7 +93,7 @@ samples, and Linux, macOS, Windows and WebAssembly render the same samples.
   downloads and a link to this file (the first v0.1.0 attached `gswavetable-0.1.0-<platform>` with
   the whole section as notes, too long to read and not named like the repository).
 - README.md written for readers that search and compare, people and AI agents alike, under the
-  project's short name, Open GS (the files of a release are `opengs-<platform>`): an
+  project's short name, OpenGS (the files of a release are `opengs-<platform>`): an
   at-a-glance table, a quick start, the evidence as charts with their numbers in text and tables
   (a recording of the Windows synth against this library's replay; the two 48 kHz converters'
   response, from `docs/charts/converter_response.cpp`), when not to use it, an FAQ, and the

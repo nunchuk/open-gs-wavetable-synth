@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write docs/images/open-gs-about.png, README.md's header and the repository's social preview.
 
-A Windows 9x "About" dialog for Open GS on the teal desktop, drawn pixel by pixel at 640 x 320
+A Windows 9x "About" dialog for OpenGS on the teal desktop, drawn pixel by pixel at 640 x 320
 with unsmoothed Tahoma (the classic Windows UI face) and doubled with nearest-neighbour scaling.
 Everything in it is drawn here: no Microsoft or Roland artwork.
 
@@ -114,11 +114,11 @@ def draw() -> Image.Image:
     icon(ImageDraw.Draw(tile), 0, 0)
     small = tile.resize((16, 16), Image.NEAREST)
     img.paste(small, (x0 + 5, y0 + 4), small)
-    d.text((x0 + 25, y0 + 4), "About Open GS", font=font(True, 11), fill=WHITE)
+    d.text((x0 + 25, y0 + 4), "About OpenGS", font=font(True, 11), fill=WHITE)
     close_button(d, x1 - 21, y0 + 5)
     # the icon and the name
     icon(d, x0 + 22, y0 + 38)
-    d.text((x0 + 72, y0 + 32), "Open GS", font=font(True, 24), fill=BLACK)
+    d.text((x0 + 72, y0 + 32), "OpenGS", font=font(True, 24), fill=BLACK)
     body = font(False, 11)
     d.text((x0 + 73, y0 + 64), "The Microsoft GS Wavetable Synth of Windows,", font=body, fill=BLACK)
     d.text((x0 + 73, y0 + 78), "reimplemented in C++20, bit-exact. MIT licensed.", font=body, fill=BLACK)
